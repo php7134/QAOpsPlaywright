@@ -1,0 +1,4 @@
+"Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
+"broken","Tue Jun 02 17:48:31 IST 2026","Tue Jun 02 17:49:06 IST 2026","34953","FirefoxExecution","moreValidations.spec.js","","","","@Web Visual Test",""
+"broken","Tue Jun 02 17:49:06 IST 2026","Tue Jun 02 17:49:41 IST 2026","35115","WebkitExecution","moreValidations.spec.js","","","","@Web Visual Test",""
+"failed","Tue Jun 02 17:48:31 IST 2026","Tue Jun 02 17:48:51 IST 2026","20444","ChromeExecution","moreValidations.spec.js","","","","@Web Visual Test",""
