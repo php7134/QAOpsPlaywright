@@ -15,6 +15,7 @@ test("Calendar validations",async({page})=>
 
     await page.locator(".react-calendar__year-view__months__month").nth(Number(monthNumber)-1).click();
     await page.locator("//abbr[text()='"+date+"']").click();
+    //calender test
 
    const inputs = page.locator(".react-date-picker__inputGroup__input");
 
