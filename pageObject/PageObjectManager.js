@@ -1,3 +1,5 @@
+// Author: php
+
 import {loginPage} from "./loginPage.js";
 import {dashBoardPage} from "./dashBoardPage.js";
 
